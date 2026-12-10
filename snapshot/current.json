@@ -1,33 +1,33 @@
 {
-  "generation": "2026-12-08-1365bae17ec0",
-  "extracted_on": "2026-12-08",
-  "source_id": "9497c34dde8a9b11f681f990cf245c35a3d23929bd377ade7df595f724db1124",
-  "source_ref": "335c4606aa87327a7df34afeca3c3c359fad6b42",
-  "source_synced_at": "2026-12-09T08:10:54.029Z",
-  "published_at": "2026-12-09T08:18:43.964418+00:00",
-  "generated_at": "2026-12-09T08:30:45.583Z",
+  "generation": "2026-12-09-6e90fd3b66c6",
+  "extracted_on": "2026-12-09",
+  "source_id": "639922a390926ead4727aca33cb1bdd4472b331c1a7b7930ab6943203865498a",
+  "source_ref": "c82d143c3d94b89756011534f9e0fa8f3d405be6",
+  "source_synced_at": "2026-12-10T08:10:45.238Z",
+  "published_at": "2026-12-10T08:32:43.357721+00:00",
+  "generated_at": "2026-12-10T08:45:46.474Z",
   "source": "MIMIT via pinned mirror",
   "license": "CC0-1.0",
   "homepage": "https://mappacarburanti.it/",
   "fuels": {
     "benzina": {
-      "file": "2026-12-08-1365bae17ec0/benzina.json",
-      "count": 21049
+      "file": "2026-12-09-6e90fd3b66c6/benzina.json",
+      "count": 21042
     },
     "gasolio": {
-      "file": "2026-12-08-1365bae17ec0/gasolio.json",
-      "count": 21094
+      "file": "2026-12-09-6e90fd3b66c6/gasolio.json",
+      "count": 21085
     },
     "gpl": {
-      "file": "2026-12-08-1365bae17ec0/gpl.json",
-      "count": 4584
+      "file": "2026-12-09-6e90fd3b66c6/gpl.json",
+      "count": 4579
     },
     "metano": {
-      "file": "2026-12-08-1365bae17ec0/metano.json",
-      "count": 1495
+      "file": "2026-12-09-6e90fd3b66c6/metano.json",
+      "count": 1493
     }
   },
-  "content_hash": "946bede7fb35ad2369d516f6162cdb076178f7f49d29d3d54ace09a4ab1e57dd",
-  "changes_file": "2026-12-08-1365bae17ec0/changes.json",
-  "previous": "2026-12-07-7f69f192fa13"
+  "content_hash": "4cd2d49586def2160d8b23d305dffda3890db370c041583df92a7d5c571017b0",
+  "changes_file": "2026-12-09-6e90fd3b66c6/changes.json",
+  "previous": "2026-12-08-1365bae17ec0"
 }
