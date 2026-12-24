@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-23T08:30:59.133Z",
-  "date": "2026-12-22",
-  "extracted_on": "2026-12-22",
-  "published_at": "2026-12-23T08:18:59.250743+00:00",
-  "generation": "2026-12-22-e10d108e4c6d",
+  "generated_at": "2026-12-24T08:45:54.046Z",
+  "date": "2026-12-23",
+  "extracted_on": "2026-12-23",
+  "published_at": "2026-12-24T08:33:50.105142+00:00",
+  "generation": "2026-12-23-27de766e6f1f",
   "source": "MIMIT Osservatorio Prezzi Carburanti",
   "license": "CC0-1.0",
   "homepage": "https://mappacarburanti.it",
-  "total_stations": 21494,
+  "total_stations": 21504,
   "fuels": {
     "benzina": {
-      "avg": 1.8696,
-      "min": 1.089,
+      "avg": 1.8689,
+      "min": 1.108,
       "max": 3.25,
-      "count": 21052
+      "count": 21062
     },
     "gasolio": {
-      "avg": 2.1289,
+      "avg": 2.1273,
       "min": 1.198,
       "max": 2.899,
-      "count": 21096
+      "count": 21107
     },
     "gpl": {
-      "avg": 0.8451,
+      "avg": 0.845,
       "min": 0.549,
       "max": 1.399,
-      "count": 4577
+      "count": 4582
     },
     "metano": {
-      "avg": 2.1489,
+      "avg": 2.1442,
       "min": 0.1,
       "max": 4.999,
-      "count": 1494
+      "count": 1496
     }
   }
 }
