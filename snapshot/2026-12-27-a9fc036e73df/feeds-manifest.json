@@ -1,0 +1,883 @@
+{
+  "schema": 1,
+  "generation": "2026-12-27-a9fc036e73df",
+  "extracted_on": "2026-12-27",
+  "source_id": "5862d02ae4da38bd46db8283911fa0f45a362283addb269bb271a232e9c7d602",
+  "source_ref": "91035ee8d3d6c1cfa3ec65b3c9a2d2196e5826f1",
+  "published_at": "2026-12-28T08:32:46.883621+00:00",
+  "counts": {
+    "citta": 108,
+    "provincia": 108,
+    "ranking": 1
+  },
+  "files": {
+    "snapshot/2026-12-27-a9fc036e73df/citta/agrigento.json": {
+      "sha256": "f88c00e331f5fd25f8b0a8c452eb21a7d5c9eae2cc7a98e0d6cef7799decafb5",
+      "bytes": 7900
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/alessandria.json": {
+      "sha256": "0399760a1311f5a63dbacf577abc00ae3f1e7f84d4daccf51ccd21d98dbc09f3",
+      "bytes": 8774
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/ancona.json": {
+      "sha256": "6886461b67e053941c0459de940a9a7bf9e1804b31f02270b0081228622c1983",
+      "bytes": 8816
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/aosta.json": {
+      "sha256": "74815f97c5eb6314a51c796155c446339bf089ef5b84444e2f2d73bb134a1077",
+      "bytes": 6780
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/arezzo.json": {
+      "sha256": "60ddcfb0ee3bf70d8f15df7d869e264b4812cb3d3a406d62ab14d44daef7be82",
+      "bytes": 10268
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/ascoli-piceno.json": {
+      "sha256": "232d5aefcf0332a6cf3f50f3dcf1cc0df669b987b703398308fed4d38e394f90",
+      "bytes": 7734
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/asti.json": {
+      "sha256": "0b0968441dd4d84390b66d6df4ced14cbc8eedacd931a6d82dc7b46ef0077463",
+      "bytes": 8247
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/avellino.json": {
+      "sha256": "836956c59ff621c01779ae72c8f13b10e5b1522df923c83039a7c8cb89c16b3a",
+      "bytes": 9463
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/bari.json": {
+      "sha256": "36c77a29ec8cf7706e9cc9d3f340e832dd75724598a066245979bd2972131458",
+      "bytes": 9838
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/barletta.json": {
+      "sha256": "438bc192faefbbc9e0e4d7bebbe3cad933f0bd956998166160db7f952d078cbc",
+      "bytes": 7573
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/belluno.json": {
+      "sha256": "6126bbccf33e9a917b703878241bea505457dc56eba3195846c2ce24c65c9010",
+      "bytes": 7250
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/benevento.json": {
+      "sha256": "531481cc075cfd4c9501e9f9021563896eecf7289f04de4edf186e133a7b5076",
+      "bytes": 8429
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/bergamo.json": {
+      "sha256": "f25e4d813a8b30e914f5fd041e2d62f3a20b1b5d2f0c27cda2fd3a829e3e99f8",
+      "bytes": 11156
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/biella.json": {
+      "sha256": "5408b5fda60e1b95e086258056e45032a15c6b71f51ef78d2a4baaa089df68ae",
+      "bytes": 7274
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/bologna.json": {
+      "sha256": "8ae664b8621422801d875f6ada0b2bb21be2703d5906eb155f692e04acf1017f",
+      "bytes": 9945
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/bolzano.json": {
+      "sha256": "fb30a0e3ca1600855bbdb8bce183e10d79cb6a431541ef830c7c65eda29b93bf",
+      "bytes": 7673
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/brescia.json": {
+      "sha256": "eee18bbed6ea52403a329da1536cdf9278b0185c0b0e01a962521f51c93c7597",
+      "bytes": 10941
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/brindisi.json": {
+      "sha256": "ad1afc40015d7df091eab559800a30149a7576675a78a5c517f1963babc5ef88",
+      "bytes": 8708
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/cagliari.json": {
+      "sha256": "8a2ea66d9dacb0c9e4ba2fb3f9a0a27094484f47358e650d0219321f676efa5f",
+      "bytes": 7240
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/caltanissetta.json": {
+      "sha256": "9acbc2b2d46c8d16474d749b84a9aa3ba8626aa9f702e4f05bbd3fd1a6fde371",
+      "bytes": 7475
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/campobasso.json": {
+      "sha256": "3d435ef633609c5abd7ad322f7d9879b2c96955251f485835a264a77268e9c6c",
+      "bytes": 7246
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/carbonia.json": {
+      "sha256": "a1ffd45ce7b1ca45e9561809cfe8379ac6dcdf9168e1701e0125b15c6c8c7868",
+      "bytes": 6374
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/caserta.json": {
+      "sha256": "b1c74e4fe0e39b0803c3dcee7cf5e92a77b21c12102b9d576f246917e8b6f1fb",
+      "bytes": 11020
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/catania.json": {
+      "sha256": "bf7392ec67151b7c338dda0f3ef5bbd8ceaa6c220cd08d28118d9481b73f8c9d",
+      "bytes": 10086
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/catanzaro.json": {
+      "sha256": "d4aea480427b9d105f9b44ed487eb4b245eca42009f98d5381c7a9f6ea28188d",
+      "bytes": 7742
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/chieti.json": {
+      "sha256": "d235bac6c1ee14c4c5d090617c5cce3f943ed486a8c9d0ad63c1b0e79e4a338d",
+      "bytes": 9635
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/como.json": {
+      "sha256": "bb8e5a9b95d211c1b1f308e9b4dc2c6e9fd7253f7356744def7699c78b6f435b",
+      "bytes": 6706
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/cosenza.json": {
+      "sha256": "d6f789b57c639dfa88edfc6da8bc3c496c973f2d16e415b3b03f9739f7e988ca",
+      "bytes": 8258
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/cremona.json": {
+      "sha256": "31ee37c1a134e1b2dc80dce0e727b18c4453391aaa986988e19654faaf074dec",
+      "bytes": 9343
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/crotone.json": {
+      "sha256": "b8d2ff1ab5b866ee408001729e4409e28b0776a03f805f96f81886fff406fd55",
+      "bytes": 7118
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/cuneo.json": {
+      "sha256": "b72d267761cfb3b0697cab5fd467d30417959d81d8b4db5c4e62f67bd0efbfad",
+      "bytes": 8890
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/enna.json": {
+      "sha256": "c93cc5af0777d19aeb6633a0c1cd0c184370fe6d12f66457c9948b14ae297e54",
+      "bytes": 6475
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/fermo.json": {
+      "sha256": "8bde4e90218a62ad10cf8a0f63c131822157f6180a2219ed77453183f21e2026",
+      "bytes": 10777
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/ferrara.json": {
+      "sha256": "ed2229d600db8b66bc231331ff2460e11aaed6cf807335bc16b5f3b8d44679ea",
+      "bytes": 9983
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/firenze.json": {
+      "sha256": "1157280e10786eefe86dc980f44a366065bf11191ba3ebd060766230bcada69e",
+      "bytes": 11183
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/foggia.json": {
+      "sha256": "215234894f938c645aa532396805d18149d7f9879e127368897479423210fe86",
+      "bytes": 8904
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/forli.json": {
+      "sha256": "54028bd5235155f5e07266c311d518bbe5589d20b8addd2e3b8f2b86fd6054ed",
+      "bytes": 10753
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/frosinone.json": {
+      "sha256": "4ba8c43d495aa34ed03fa825d19135fb30ccab51a0f7aae5f357ef33615c698b",
+      "bytes": 9879
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/genova.json": {
+      "sha256": "d727e427927ed6c926db902436a268738f48cfa7c1f2f45f679ceb4b0bbff5c8",
+      "bytes": 6856
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/gorizia.json": {
+      "sha256": "91c207a893dbf2df88f18c9284af0def3dc0ec7c47e80ad0854110f6ca90ebbe",
+      "bytes": 5379
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/grosseto.json": {
+      "sha256": "16ec45f0d2ea9762d094c2aeab797f33230fdbb0650868c6eda07f1845ebe02c",
+      "bytes": 10200
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/imperia.json": {
+      "sha256": "bebffce050f15b5647b90f2e76910146a54df71ec7659effed643a91c931fe61",
+      "bytes": 6706
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/isernia.json": {
+      "sha256": "040f36eaa5cd90f7a1d7bcaedc1195a8ca9a899ff9da638244ad24b4e982a57f",
+      "bytes": 6787
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/la-spezia.json": {
+      "sha256": "b9e80e8e596c51c8c0efc328d06a6d3f01d775cf89334d24052f969c52cb454c",
+      "bytes": 6606
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/laquila.json": {
+      "sha256": "94ad381a4520cf0d7e0c71bbde227dcf166b5b463a330a4ea0f34d6d616e6b7d",
+      "bytes": 8499
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/latina.json": {
+      "sha256": "def298fe7f6f93da455cfc8c5335cdead4cdba5fc54ba01cbe3650431b0ae4f0",
+      "bytes": 10209
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/lecce.json": {
+      "sha256": "615c5d2a06d77ce8b7fd28836aba75569e90d5a8fbd9b4a4853b6f6bf9f2f908",
+      "bytes": 9121
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/lecco.json": {
+      "sha256": "2477db3b1dee6bf9d173ec108852cfaa71b3f82974fa3dcf4cd708bcd8900a37",
+      "bytes": 6455
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/livorno.json": {
+      "sha256": "63c38db06a96750781d1156a1da60b57546f05bb31ffa9ba3f9f05cc36ac1853",
+      "bytes": 9183
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/lodi.json": {
+      "sha256": "f3ee345b10c53442896cd83390a81c158628dbd94de61a39b8509f3e701f9d9a",
+      "bytes": 8167
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/lucca.json": {
+      "sha256": "8546bca80fc32ec18d170fe0c7f40db955dcd6a1990a4d826fb7261fab7ba276",
+      "bytes": 8422
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/macerata.json": {
+      "sha256": "da7986e6de3710f5cfdb5d310ffa7efe45fca6d556946970474e41ff5d10b325",
+      "bytes": 10033
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/mantova.json": {
+      "sha256": "9ba36da2d1362110c87b0d29a37de24c4da5f5cf1656910859f21b5750956179",
+      "bytes": 9842
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/massa.json": {
+      "sha256": "380409075f3c23c0fafbb5277f4b7e51cad2cf9ae17c11cc4a49ff672a6e3b57",
+      "bytes": 7796
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/matera.json": {
+      "sha256": "e288e565fa62f21d90cc2d28f0f7f7a7e9d4e7332c3a69bcae649f4bba425d4e",
+      "bytes": 7458
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/messina.json": {
+      "sha256": "99adfa0f7d68fe01af8e4930e768ff9d143fd692279f6eec409bd947446e0e15",
+      "bytes": 7387
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/milano.json": {
+      "sha256": "98353197a64d1e18cde7e7bba4b5929516f89f0a496382766d84f70214790eb8",
+      "bytes": 11160
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/modena.json": {
+      "sha256": "4a95f73d15fb12b6b24cf5f53993c9d409832a22351d275e07f6aba01f07d5e1",
+      "bytes": 11056
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/monza.json": {
+      "sha256": "43c5287112953cb51816296727e0ada77c43ab60546be75b926acd68bde6beee",
+      "bytes": 9537
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/napoli.json": {
+      "sha256": "1db1b9df940f6b51674c4040ba805591cae43ae41576a9706821d3347e25e119",
+      "bytes": 10474
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/novara.json": {
+      "sha256": "ac9aeed261c78a29a4c3a8dae78fbecddb3101bd558c7946def3ee7fc6e58768",
+      "bytes": 9520
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/nuoro.json": {
+      "sha256": "fc3c4e482f977c2a41b7f671a42d6e002c80924dd0576af727496f28f2eee767",
+      "bytes": 6512
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/oristano.json": {
+      "sha256": "9e044ef04950173265ab91fe43f8461aa12dcdbe40b5fd16e42662de34550821",
+      "bytes": 6709
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/padova.json": {
+      "sha256": "d89fe2f7a297a3d8ec68873537891576d750c33f7c5cf07249e29584c7ab7051",
+      "bytes": 10702
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/palermo.json": {
+      "sha256": "dfba8ef4079406c1b23c1ab8bd2f169e00406512ca99b6e18e72a833e7ce9b4e",
+      "bytes": 9639
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/parma.json": {
+      "sha256": "947092266e66414ca9894345185fbc5479612799c804ba94ca0fae196fbabb48",
+      "bytes": 10643
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/pavia.json": {
+      "sha256": "490546510710e9338b9d34f21d8cd1ee8193e02fdf78545bba9255ffafafb29f",
+      "bytes": 9236
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/perugia.json": {
+      "sha256": "7c74bd4980b82ab33df0bd531c2c91d08dc8fe68ed6977eff0879510335ece81",
+      "bytes": 10804
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/pesaro.json": {
+      "sha256": "8bb7833cc904ec99983d91d8b6897cb5be6952e86c49493bb80044dff8c7ef9d",
+      "bytes": 8792
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/pescara.json": {
+      "sha256": "5b9a41575e055b8c281e4ddb72329803fb52432bc3c1d33a8b2445df0c901ca5",
+      "bytes": 8690
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/piacenza.json": {
+      "sha256": "225ac708d58a12785d8968994d4a7464025407ee11f20cef1c359938936b4f4f",
+      "bytes": 9484
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/pisa.json": {
+      "sha256": "825cf07c3bd1de6d5276cf1adb6777def9794a90c307ce755e16bb4c6d85af16",
+      "bytes": 10145
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/pistoia.json": {
+      "sha256": "a12db9c87eda7b5f94f9d9a345ccd0caa0a267685dbfe592c5d0d3c7f87dcf4e",
+      "bytes": 9699
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/pordenone.json": {
+      "sha256": "56f16535df89d485517558f204de81f5123934f7ad9536611a315ce60c621cef",
+      "bytes": 8732
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/potenza.json": {
+      "sha256": "5a8f5e765ad759e3b79dce2e98e9820770dd016a2428e65fa417836b46f1b41c",
+      "bytes": 7962
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/prato.json": {
+      "sha256": "5ebf23d3245898d30357a5dac090533e9decea65233315c45a89dca74400a091",
+      "bytes": 10555
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/ragusa.json": {
+      "sha256": "4c88e630c006d52fdce42f4bc8af344a319d79c9f8a39bddfc203fcd1fe6a6b4",
+      "bytes": 8072
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/ravenna.json": {
+      "sha256": "e4ab9e1978fb4f070f7e17bafcc77976b67567d839c8ef8c74fac4614747af93",
+      "bytes": 10248
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/reggio-calabria.json": {
+      "sha256": "fe6a5acfadbc6fefbe482d986666f2f1861bcaea3398e88da91bcfe93fd0cbb0",
+      "bytes": 7275
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/reggio-emilia.json": {
+      "sha256": "7c61960d8ca86ae8632bf620ece6433d2986f13b7af276bbd02b507b88b2b17f",
+      "bytes": 11050
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/rieti.json": {
+      "sha256": "96fe4d53d62512353f54ad27af1f4c35085817774ecf499665799fe4d4b49d56",
+      "bytes": 9452
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/rimini.json": {
+      "sha256": "42dd03b835eee425cb4dbee6864a82a830dd3470f38375af715896524d014001",
+      "bytes": 9260
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/roma.json": {
+      "sha256": "d6b8969700c9d121eaee9de8cd5d1876e0bbc86e54fe7abffa84b18075a8bc93",
+      "bytes": 8792
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/rovigo.json": {
+      "sha256": "e724b166cc3a38e075cd272951490e6f55fc1bb5ac9e0b22ea91ba4052a230b7",
+      "bytes": 9760
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/salerno.json": {
+      "sha256": "fcccfee9375a788654f289aa23307440c44755c8a94675655aaed2af420f61ea",
+      "bytes": 9305
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/sassari.json": {
+      "sha256": "0c7da1b0d1b80bdd3e737dd66db31d6ff2acd6da75930a670ffda9b7e65f71fb",
+      "bytes": 6944
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/savona.json": {
+      "sha256": "e83a50ce7b02ca262ae6cbcd200f80fe81ff9e230c14df5c6cf7ebf8771eea75",
+      "bytes": 6949
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/siena.json": {
+      "sha256": "6b0a3123ee523c4548110c2257644ad354cea1ef7bf2dfcb10acb846ffdc243f",
+      "bytes": 8541
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/siracusa.json": {
+      "sha256": "7bf8c801c3c4ed34eb5040dd81bc795d32db197b3edae3e080670b73e9e6973a",
+      "bytes": 7935
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/sondrio.json": {
+      "sha256": "01c1bea9ba50a64b237b4e3b905439fb6192d6d27b4a25fa8cbb484781c45de8",
+      "bytes": 6417
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/taranto.json": {
+      "sha256": "c71a3d9d7a891922707a937fd6f96d21a0013a433e38e26c123ee781145a13e3",
+      "bytes": 8299
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/teramo.json": {
+      "sha256": "9233b3c25b053a4b4597b9aa4b804dc1341928fb3efcf2eae23355dae621fd07",
+      "bytes": 8974
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/terni.json": {
+      "sha256": "06d3c4aa7b0f3e838518af00ebf4470fecc17220b9087b2f35d6ad9f6fbefafb",
+      "bytes": 10073
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/torino.json": {
+      "sha256": "a129c614b3b6038d70a573e8335040884656df71bf39d92e9af9150056ea4e9e",
+      "bytes": 10583
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/trani.json": {
+      "sha256": "a6a02817a7527f6703aa8f310708648f03d2e81ba95848f3f4a6234e4500056b",
+      "bytes": 6262
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/trapani.json": {
+      "sha256": "70f2741cfdabe37055dd7441b7c28574f25b69905a9bf8f5069397d01bcd5f1b",
+      "bytes": 7347
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/trento.json": {
+      "sha256": "7d74aa07da12a3c3f4187e0728723d5efbc461f4c7c764014d2ef186db076860",
+      "bytes": 7932
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/treviso.json": {
+      "sha256": "8ddf093912d6fae3b97ffb41479ed988504e17b3d9e5b69b7dbfdf01f50dc2d9",
+      "bytes": 9160
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/trieste.json": {
+      "sha256": "1d5ae332f0f989a7681d888c1be4454fd45af939e1d348051e27233316fc6016",
+      "bytes": 6162
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/udine.json": {
+      "sha256": "95325d785c09f55b487e70f94a614aaed4ad6fd08c54007180b1c69b8291ff1e",
+      "bytes": 10089
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/varese.json": {
+      "sha256": "e61b0d10f459070d2b685c8aee8836064d54ea1a50ff05dde620ed07358d501c",
+      "bytes": 6150
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/venezia.json": {
+      "sha256": "8a436f1fc0e8bd00b5988a0e1a24c8623c0e14193b6156ff9c93fb40973408d4",
+      "bytes": 6354
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/verbania.json": {
+      "sha256": "0b7aeea6adec66dc330373976a0df20f5ccb57ee1859aea344db9db2586d4a73",
+      "bytes": 5974
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/vercelli.json": {
+      "sha256": "e241dc9e773cdadfec5c9f933975cb53fe0b1a88e732f274ac8eaa68abca44c4",
+      "bytes": 8352
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/verona.json": {
+      "sha256": "8b41d8a1f7616714615acb2583fad3411244075f1d6a064c83337297132e3eab",
+      "bytes": 10756
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/vibo-valentia.json": {
+      "sha256": "ea82302a32135d51f5c51de65ee0ea45e1320ebbde75a7e03c46b708bf6f34e9",
+      "bytes": 7176
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/vicenza.json": {
+      "sha256": "60cd5b1463fab44ca70bdbc4ef1796df9a6e1197dce6eeaa901793d6a90a02b7",
+      "bytes": 8766
+    },
+    "snapshot/2026-12-27-a9fc036e73df/citta/viterbo.json": {
+      "sha256": "b29e873103942770e008c55616627b5bfe221690a6fae16d2e8fa76744fc46d9",
+      "bytes": 9237
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/agrigento.json": {
+      "sha256": "a91d65aa541dd0d6dd72b807d53faec76da8f6156a0b9b85d94a6bafe57cfbe2",
+      "bytes": 8772
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/alessandria.json": {
+      "sha256": "c5cc7b33b9519877826cecf3c49b1041d4b5258b63e46df64fe4fe79a56435a4",
+      "bytes": 10829
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/ancona.json": {
+      "sha256": "f6d89ecd8b80f5e8d0afb68953b0eb2d8b8a169b01e7d6165b5dfd40800bb83f",
+      "bytes": 11962
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/aosta.json": {
+      "sha256": "076d70028de5152ec8325ff42352df5f2d72aec05c463e169d505d4e8837f62b",
+      "bytes": 7122
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/arezzo.json": {
+      "sha256": "3d9ad571fa539d2e4298afdf0fcdff65bef28fcca2255130eab484038b848691",
+      "bytes": 11267
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/ascoli-piceno.json": {
+      "sha256": "da451664f08c1f89ce8dc929b1e69476ce989913c94e8745865905446fa6ef12",
+      "bytes": 11243
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/asti.json": {
+      "sha256": "044043de377115e849cd962c0ef9188947aed326947bc38a6125c35839bb7948",
+      "bytes": 10923
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/avellino.json": {
+      "sha256": "2d62019d228dfb263f222a8ff08c746eb02aa5833c84b51a8db5eba41e82b798",
+      "bytes": 11673
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/bari.json": {
+      "sha256": "6f3bd88a21b835e7eed32a64f5ac59689d347f4cd4edf3f3257e6205a674c439",
+      "bytes": 10869
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/barletta.json": {
+      "sha256": "7b9f5f0a1e289a8a43c361bea4dc0cb67f4b3ac7651507a3a4f2fbea8cd22891",
+      "bytes": 11077
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/belluno.json": {
+      "sha256": "831527f2dbe2557e5567fbc606116ab284af87ca2344b19167b44ede8c3f487c",
+      "bytes": 9911
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/benevento.json": {
+      "sha256": "ed51e3d5a568fbba9e06f3481f9ccc8a4e6d4c8c51ab9dd55beb1df771cbbf21",
+      "bytes": 11115
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/bergamo.json": {
+      "sha256": "2c9f1f63fd086de1fa964a1288587abe42c3ab19fb1b7436cd0f50ab7b824090",
+      "bytes": 11422
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/biella.json": {
+      "sha256": "c4b7f3e54b19d57ec8dbb00d1286b4b05fa75da98e57fd29175e43743332cd11",
+      "bytes": 10516
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/bologna.json": {
+      "sha256": "440f3a8f353ee8ea6a4e6ac5ff283c34e7a8e29755e8fec7d615bf7c1d7d3ded",
+      "bytes": 11377
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/bolzano.json": {
+      "sha256": "874f0f142f96720e3f7f9b67a8bec5650c57792712128f591b339b88468beb4b",
+      "bytes": 9854
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/brescia.json": {
+      "sha256": "4c4c4d82d48938553fd2edf56f3a23f1bdcc25d984f328acac62864a8c7e2649",
+      "bytes": 11040
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/brindisi.json": {
+      "sha256": "75a033950209d1523433635bee8009143269cba6240404525d475d88132ec291",
+      "bytes": 11623
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/cagliari.json": {
+      "sha256": "5b1d36e9d9f80388808e665e51e9d527e47ead65bac003e41e66948b6d50da87",
+      "bytes": 8145
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/caltanissetta.json": {
+      "sha256": "bf2ff2292027bee8b8e97529e9ff1fb13f60a521b1e872f6da06c63870aafeca",
+      "bytes": 9021
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/campobasso.json": {
+      "sha256": "530d948c44d3058b5b6c0d79e9593f73652d257eb2b81b06d607ca7faab83144",
+      "bytes": 9773
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/carbonia.json": {
+      "sha256": "0d3521cc4dc93f08b8546d11754de54edfeb9aee92d5b15a6ad59e68a5818994",
+      "bytes": 7265
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/caserta.json": {
+      "sha256": "9704ea88324ae86b2115a01fa290c8d64f3621b68fd16ca4c44c47f49345675c",
+      "bytes": 11113
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/catania.json": {
+      "sha256": "1e9cb6cafca9624a153142d0423dc992bb498118f5312205fa0d0da541365f4f",
+      "bytes": 11385
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/catanzaro.json": {
+      "sha256": "91d97e8d8eef24919cc32d0d61c8ae9ec63a78e9d33e1dcfc61fcfe33b539686",
+      "bytes": 9297
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/chieti.json": {
+      "sha256": "eff29978d923cc2217282f73b0faeb40b1dbbd02dff64bb5bcad58900b4ace0e",
+      "bytes": 11238
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/como.json": {
+      "sha256": "63c1525b368ac5572062a32483441522699839d9d6f17013c5019f290d5c7d26",
+      "bytes": 11155
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/cosenza.json": {
+      "sha256": "952d2f18dcd7177edbc2b2f9e339155c8d1817aff73790157e1fda7d6bb0aab7",
+      "bytes": 10248
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/cremona.json": {
+      "sha256": "e53460a7990c82411a202886d3e967cd7c01650ab9fd173ee2b5ad117826ba60",
+      "bytes": 11183
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/crotone.json": {
+      "sha256": "5aa15516b1a9e2eb8b6517b490f141b41f2d2a061a02ed91459f8f3bd4911544",
+      "bytes": 8722
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/cuneo.json": {
+      "sha256": "a5802e86bceead600484d2476df4a7052f0647f5f3021d82c2a16ced6324a333",
+      "bytes": 9194
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/enna.json": {
+      "sha256": "ce652b1eb1ab664105e947c6eca2d1bb92fa29fc010f16487569d8ab727c5289",
+      "bytes": 9341
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/fermo.json": {
+      "sha256": "6187af5d453172ed24a267c863bca81e510e77c740088643da00a8bba6e2cc98",
+      "bytes": 11299
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/ferrara.json": {
+      "sha256": "0306c8856ae72d885b720a3443f940ad2d82390e61691865d97524775fd4b4d8",
+      "bytes": 11102
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/firenze.json": {
+      "sha256": "6deec6b09ab9546357350d5c534b80b6349359637833557716d08aca7d6da49a",
+      "bytes": 11466
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/foggia.json": {
+      "sha256": "5ed54359915d5d836cae08fc4fdeb1d8fea806109cfadd59ecd4d91925b8801e",
+      "bytes": 10437
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/forli.json": {
+      "sha256": "0f0e7be8849a12ddd3267f1aa6a47f008b5dffbc1acc113c651f579b80483bda",
+      "bytes": 11564
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/frosinone.json": {
+      "sha256": "3a68d0ec64f2be22ba8fac4a336063c97760ef637a6333cd90ef26acb4dc9b7a",
+      "bytes": 10958
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/genova.json": {
+      "sha256": "457a1d208cafba66634b931ee94c35143130e8c37c7da03d333a5a76f89a3f4d",
+      "bytes": 8802
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/gorizia.json": {
+      "sha256": "5c93def3e399d098660ce2796cc89761c6a31351a55ed0f17d422165b6f016ba",
+      "bytes": 9008
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/grosseto.json": {
+      "sha256": "5dcaba3992a1bf47f5f6bb18f7ac5b17df215fa5d4d635b15918e73674286268",
+      "bytes": 11021
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/imperia.json": {
+      "sha256": "afb0c26255b8fad76be869714505282a5186b1ba167e6fe507a4754f3b5ba9ec",
+      "bytes": 7825
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/isernia.json": {
+      "sha256": "3084fafa589a2df8b26afc704a7394de41d7136f735ebd8b78b2a15e5c29e479",
+      "bytes": 9647
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/la-spezia.json": {
+      "sha256": "74739750127885cf4cfe354c65c8cede818e489a95b76416101370312377e774",
+      "bytes": 10390
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/laquila.json": {
+      "sha256": "1baaa6499f3cea900777503f98350243f66f9696652bb3e8798d223ac92b0a6d",
+      "bytes": 9154
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/latina.json": {
+      "sha256": "2dfd4c00da257ef5dacf65f4c10ef3477a718346609791c23d2304a79b76752f",
+      "bytes": 11262
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/lecce.json": {
+      "sha256": "28a1ab09926dc7aa507ff565642ceeb34a92fd7041cd8ff3f2e8bc9a147163c1",
+      "bytes": 11582
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/lecco.json": {
+      "sha256": "f0a434e37017cef9de3cc73261dc66cf7956834994139e436d8b9fe6d24c1887",
+      "bytes": 11280
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/livorno.json": {
+      "sha256": "1a73411133dd7760ca42e7e5ed2ea6acef1f539826169bb75d1f246ed7634255",
+      "bytes": 11564
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/lodi.json": {
+      "sha256": "0f7579df5ab3da84a46a11d278f9852aa4a7608b74781439a985ee91dd19dbd8",
+      "bytes": 11611
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/lucca.json": {
+      "sha256": "922991c646a212aaf7b960ab840796b585b1cc138915cc7ae76521dec032d641",
+      "bytes": 11952
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/macerata.json": {
+      "sha256": "28f48310828b904be3c5da4b89ec7243f507f3200e8c7fd7b35ea46f1f54842f",
+      "bytes": 11887
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/mantova.json": {
+      "sha256": "d8f4f0fea3590eff3ed6e37b1819f51d6fe4a35c13baccac72bc6badcf172f45",
+      "bytes": 12055
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/massa.json": {
+      "sha256": "29258e4b8d8c337311cf1768c92d3abfa3311f6dbba7491e8646aaa6d15543d9",
+      "bytes": 10786
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/matera.json": {
+      "sha256": "755e6d2244199408fc734eed78bc40178c5b6831b147b0a262ab1bda2789ed67",
+      "bytes": 11137
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/messina.json": {
+      "sha256": "fb6724e56bc8b2e0143ab0d97a78bec14803ab7195db5098f1beb15c0b4a4db5",
+      "bytes": 10502
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/milano.json": {
+      "sha256": "82148e846e8e7e6c12eceef474990d38a9501e8ef96c703a0f40fb150e035f85",
+      "bytes": 11497
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/modena.json": {
+      "sha256": "fb6a9e3e72cc232db58cbc46dff87c8d0e2b9c90884a06ed2b61e0a4540255b5",
+      "bytes": 11422
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/monza.json": {
+      "sha256": "ae119d8f14d35af9bc6ef70348ab044f8400c64390c95a03b05dd847c7ad2950",
+      "bytes": 11430
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/napoli.json": {
+      "sha256": "ba67620334d52072ba0dd22ab9b87a9cd2db8c8196a9c8f19bd072c071d29259",
+      "bytes": 11865
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/novara.json": {
+      "sha256": "70e429fa6ff3a941adc1afb1544ed52167bfa4e4248ada355716130bd78cd6b1",
+      "bytes": 11395
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/nuoro.json": {
+      "sha256": "1c82c633f5997000971a13a5a557fc94d5959e58f16fe80973a1dde704508bbc",
+      "bytes": 9024
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/oristano.json": {
+      "sha256": "a48b50c46b466f3851828b765cfe8a3e7bdef83052a27a8dd4a0d90d53a8a1d6",
+      "bytes": 8467
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/padova.json": {
+      "sha256": "aa8252a0b2bf94e15460eeb11216435bf731daa38c4f91b507be06ce75d54c38",
+      "bytes": 10573
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/palermo.json": {
+      "sha256": "0c8574cf3c82d020bce3140ff6352dd7f831d3051814cbf4ad1d3384560e3e14",
+      "bytes": 10496
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/parma.json": {
+      "sha256": "90db97d3b69ef39d1ad5a3fca1b64e17d27c9176e73dee3ab3a52d9961420ad3",
+      "bytes": 10753
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/pavia.json": {
+      "sha256": "3d589c1eba31be7579dd08de04a5e12c0f07682f479bb2671589f96b338e49ec",
+      "bytes": 11561
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/perugia.json": {
+      "sha256": "bb8d43a5019dbce4ad927096d98275e9fe69efe6eeaef64086692cbe4f390fba",
+      "bytes": 11517
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/pesaro.json": {
+      "sha256": "6553ea92f8ba6739cab4aedf7f19db669024d6b381225a6b91d0966472f45839",
+      "bytes": 11085
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/pescara.json": {
+      "sha256": "850067d662fa94a98d7ec127fc88055ffbc5aeeddf6c143ff4af519b750247e4",
+      "bytes": 11128
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/piacenza.json": {
+      "sha256": "7aca23b6d7ccb509bdf2225eca1da7b8a685c0652d1e49f2b1b65d2daf7fb026",
+      "bytes": 11303
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/pisa.json": {
+      "sha256": "51d6f914987e7b94de7a4dd9a42d291ef0bddb16f12d3a39db59b8588690c6fd",
+      "bytes": 11580
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/pistoia.json": {
+      "sha256": "558fea3ec62784526ed39a3ee130ec90af9918179f5aeef459748d756e946e40",
+      "bytes": 11806
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/pordenone.json": {
+      "sha256": "e384b1c1338c44f41849c9c5f2700a9cc3fcb23303a864b7c27998b9711b6a6f",
+      "bytes": 10741
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/potenza.json": {
+      "sha256": "9e9501baf37ac50220c98d46b93b411ee171a55ac774ee62a4f42579a05c8dc1",
+      "bytes": 10385
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/prato.json": {
+      "sha256": "6b92820c7ab4f79dabeeaf5ec8b3102b5d565bed1cc2857543b7a0de175a86ee",
+      "bytes": 11835
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/ragusa.json": {
+      "sha256": "4372bf2dc8828f2f20bb6969aa750a1059258c15993e10b464ad48c825196047",
+      "bytes": 10603
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/ravenna.json": {
+      "sha256": "342c23bbefc4ff7190d675452784dbc3ee2dde6a90e1fe498e9d60a606d1d9a6",
+      "bytes": 11797
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/reggio-calabria.json": {
+      "sha256": "5fa478e429b5f7a7b8407834a1aba3beb06857b48180820b1e60f8adce46074a",
+      "bytes": 9981
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/reggio-emilia.json": {
+      "sha256": "dec69892cddb50c69e39fd101382ad5a4d368e5434619f7f371ac5cc1434762a",
+      "bytes": 11190
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/rieti.json": {
+      "sha256": "6f0d7d33279f5cd1122231e812ea0d9c44bb30c3ec304de028c32b165a5d0936",
+      "bytes": 11117
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/rimini.json": {
+      "sha256": "79fa650f249f8e6084d507ddfcfb4e5de9c5ee01bbc018005f7d95eb02555046",
+      "bytes": 11183
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/roma.json": {
+      "sha256": "16e6b70c7e6964cfbb65ac21324ea49960366ca9c499f39f38c11ff358bf149e",
+      "bytes": 11471
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/rovigo.json": {
+      "sha256": "5269bf7f019b259e8e0a8abccdd143ba9c18a37251f0da2ee317b10ef6c26061",
+      "bytes": 11298
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/salerno.json": {
+      "sha256": "1db50849e356878f890c519792990041a9f2eb1bc6f057c0e1d80c164ebfe75e",
+      "bytes": 11778
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/sassari.json": {
+      "sha256": "69fd3b4dceb51c3e7eb4c5dc7105dca37a6f209f59c0398e73baa7b0e98c9076",
+      "bytes": 8349
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/savona.json": {
+      "sha256": "e3594bfc6e36fe6d4870b53978aa54d7cdf89a8ad05fa777afd4eebec483693f",
+      "bytes": 9180
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/siena.json": {
+      "sha256": "d076f2965b1e75b62ae2a33af729ab2e2e37700fcec94e7216fecfbdbe2d8f03",
+      "bytes": 11601
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/siracusa.json": {
+      "sha256": "f5df3c4b44e6e9b4b1f07483d88aa63b28fd549773413526e4ebfd06d4c46a40",
+      "bytes": 9311
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/sondrio.json": {
+      "sha256": "86ce790a2826b4953bd367608b37a8912e18907a9d22cc681a821170701e8d70",
+      "bytes": 7174
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/taranto.json": {
+      "sha256": "0ea1910d4e371edb5a450db1b9e931f70ac70666b7971b5f58535ec6bae98cf3",
+      "bytes": 11089
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/teramo.json": {
+      "sha256": "ef0d59f0f5e66e18f8c32c2701597f682962898bb4f4f2b5a5f8a319aa28f944",
+      "bytes": 11071
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/terni.json": {
+      "sha256": "f3785e36fb7bc968bc7a1759c568460027167ff0a875783a99c2eaebad917879",
+      "bytes": 11120
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/torino.json": {
+      "sha256": "97db7ea888702abeb17a74e356ca329f2ba31ac009a48f3c5d99884dcfdb577a",
+      "bytes": 11447
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/trani.json": {
+      "sha256": "c1e89801cb14e8d85fd7106a9a1f8621a5af40cd418e2b3f02280aa1d2a36c89",
+      "bytes": 10964
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/trapani.json": {
+      "sha256": "f1714b99c769a5feccf84a35885ed1f9d64f091f9addf339fc66851507aa85cf",
+      "bytes": 8651
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/trento.json": {
+      "sha256": "bea91117b28a6688ebcaeee68f9e96779ba1a05917e0d5b6b319571aa1257a24",
+      "bytes": 11077
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/treviso.json": {
+      "sha256": "562403e217ec95d375e15c2167f16d5974d00ee396c0f161d75414c02c92bd4d",
+      "bytes": 11440
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/trieste.json": {
+      "sha256": "74ee671e1a8ffc85fad45bf3e5478b9ffab2d880d5a7c4ec962db8be2fbeb62c",
+      "bytes": 6762
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/udine.json": {
+      "sha256": "99b48513ee365ca56912e431d6316c4de2ec88748eade825b2c867e88b21dcf6",
+      "bytes": 10436
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/varese.json": {
+      "sha256": "22326dbfdec7a14e3b10113dbe48ab947fcf3c90fb027594b3c3fbb77a53124f",
+      "bytes": 10935
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/venezia.json": {
+      "sha256": "7b3970e13b1f2e143cdab165d57f7fb4dea044036a5228b1a3f8bf50af9eb36c",
+      "bytes": 11491
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/verbania.json": {
+      "sha256": "ba77b1194dd84a1a5ca702bd23a82f511b335f8473abb4fa6a7f7c22e36ae3ff",
+      "bytes": 10417
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/vercelli.json": {
+      "sha256": "385415e43d935fb66f8f2d7b0ba180c7a606f801fb843065e22e3c43ff3a47fc",
+      "bytes": 10982
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/verona.json": {
+      "sha256": "3a085b8c07f6a56aa962d785095232f1de7f828e938031cd26978e6b419609e3",
+      "bytes": 11614
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/vibo-valentia.json": {
+      "sha256": "56f1713bd66e782a756860ac9a5b81407240d30ed1ebff957bc716c6cfb4ee3f",
+      "bytes": 8980
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/vicenza.json": {
+      "sha256": "f87f62c43ec7cd90c62cb92ae63630f5b34602b544ea3d07b373a52115cf8b0b",
+      "bytes": 10951
+    },
+    "snapshot/2026-12-27-a9fc036e73df/provincia/viterbo.json": {
+      "sha256": "6560cab9d97d7c0ac34b3ce95f574bdcdcf06feefb80376791a21cd6f816bc2d",
+      "bytes": 10944
+    },
+    "snapshot/2026-12-27-a9fc036e73df/ranking-capoluoghi.json": {
+      "sha256": "61b5108d3e4f26847676379e4df473d7c6455c3bea7484dc901c211eac9e9ade",
+      "bytes": 2727
+    }
+  }
+}
