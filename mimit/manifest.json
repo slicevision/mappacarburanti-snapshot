@@ -1,21 +1,21 @@
 {
   "manifest_version": 1,
-  "extracted_on": "2026-12-28",
-  "prices_extracted_on": "2026-12-28",
-  "registry_extracted_on": "2026-12-28",
-  "prices_sha256": "fa53f1e9c4dbe91056985f5904b0b434d9394d0e99ff8a45f3320b33e64fc99f",
-  "registry_sha256": "1f21d97909b4a2522564733d383a4462cc467d8123f04cb1bb14c95364d95390",
-  "prices_rows": 92912,
-  "registry_rows": 24032,
-  "prices_bytes": 3946048,
-  "registry_bytes": 3583672,
-  "candidate_pairs": 48244,
+  "extracted_on": "2026-12-29",
+  "prices_extracted_on": "2026-12-29",
+  "registry_extracted_on": "2026-12-29",
+  "prices_sha256": "2a4ad8b7473f269028164bd7e0c04c1fd591369bede32667bc7a7a678e376d73",
+  "registry_sha256": "5dd8ca75d2cd9de06d3472af22670d79fc642afb43c36e1c740516105cb87d8f",
+  "prices_rows": 92808,
+  "registry_rows": 24030,
+  "prices_bytes": 3941536,
+  "registry_bytes": 3583276,
+  "candidate_pairs": 48203,
   "pairs_by_fuel": {
-    "benzina": 21063,
-    "gasolio": 21105,
-    "gpl": 4581,
-    "metano": 1495
+    "benzina": 21044,
+    "gasolio": 21088,
+    "gpl": 4579,
+    "metano": 1492
   },
-  "source_id": "20136f0834c475c2e70e2525a3e8276f98797770e070f447f4a12947ef56f876",
-  "source_synced_at": "2026-12-29T08:11:10.967Z"
+  "source_id": "ea5ead58108f244b6d0fe923931957926c7e9a1d0302be3cddd177e38e0154d2",
+  "source_synced_at": "2026-12-30T08:10:58.591Z"
 }
