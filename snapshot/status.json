@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-31T08:45:57.360Z",
+  "updated_at": "2027-01-02T08:45:43.008Z",
   "current": {
-    "generation": "2026-12-30-624c192e3880",
-    "extracted_on": "2026-12-30",
-    "source_id": "c32747ea60804f72f13e9d9249ea50ab30dfae88096727a57e19f453ff2c0d08",
-    "source_ref": "3c6d84535dd89560509212a6eeeacc926c3b90bb",
-    "source_synced_at": "2026-12-31T08:10:52.325Z",
-    "published_at": "2026-12-31T08:32:58.380274+00:00",
-    "generated_at": "2026-12-31T08:45:57.181Z",
-    "content_hash": "f062280fbb26c46815f47d135dca5902f8f9f46339ec51ee460307debba7544b"
+    "generation": "2027-01-01-e90ed21d04f3",
+    "extracted_on": "2027-01-01",
+    "source_id": "f8c261bb8de2505961ff0a9ec1de5d3836a07d6ad2a7b2617b446207cac3b001",
+    "source_ref": "91948d647fa29f2cf54cecade32e5cbc71d56fbc",
+    "source_synced_at": "2027-01-02T08:10:51.966Z",
+    "published_at": "2027-01-02T08:33:50.239422+00:00",
+    "generated_at": "2027-01-02T08:45:42.805Z",
+    "content_hash": "5e284671a28c4196f7ff907a0ecf4f2b7b03be778aa656594698b7a8cc0660a2"
   },
   "previous": {
-    "generation": "2026-12-29-f8def691a71d",
-    "generated_at": "2026-12-30T08:45:54.731Z"
+    "generation": "2026-12-30-624c192e3880",
+    "generated_at": "2026-12-31T08:45:57.181Z"
   },
   "db": {
     "published": true,
-    "generation": "2026-12-30-624c192e3880",
-    "source_id": "c32747ea60804f72f13e9d9249ea50ab30dfae88096727a57e19f453ff2c0d08",
+    "generation": "2027-01-01-e90ed21d04f3",
+    "source_id": "f8c261bb8de2505961ff0a9ec1de5d3836a07d6ad2a7b2617b446207cac3b001",
     "gate_closed_since": null
   },
   "mismatch": false,
-  "last_success_at": "2026-12-31T08:45:57.360Z",
+  "last_success_at": "2027-01-02T08:45:43.008Z",
   "last_failure_at": "2026-12-28T08:45:56.602Z",
   "last_failure_reason": "mirror_manifest_unreachable: HTTP 503"
 }
